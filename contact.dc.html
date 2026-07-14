@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Contact | FinAdWorks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;padding-top:76px;background:#ffffff;color:#1a2530;font-family:'Public Sans',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6;}
+a{color:#1A69B3;text-decoration:none;}
+a:hover{color:#0A213D;}
+h1,h2,h3,h4,p,ul{margin:0;}
+input:focus,textarea:focus{outline:2px solid #1A69B3;outline-offset:1px;}
+@media(max-width:900px){
+  #nav-links{gap:18px;flex-wrap:wrap;justify-content:flex-end;row-gap:12px;}
+  #how-grid{grid-template-columns:1fr !important;gap:32px !important;}
+  #how-grid>div:first-child{position:static !important;}
+  #contact-grid{grid-template-columns:1fr !important;gap:48px !important;}
+  #contact-info{border-left:none !important;padding-left:0 !important;border-top:1px solid #e3e7eb;padding-top:40px !important;}
+  .form-2col{grid-template-columns:1fr !important;}
+  #cta-inner{flex-direction:column;align-items:flex-start !important;}
+  #footer-inner{grid-template-columns:1fr !important;gap:36px !important;}
+  .rspad{padding-left:24px !important;padding-right:24px !important;}
+  #nav-links{display:none !important;}
+  #hamburger-btn{display:flex !important;}
+}
+@media(max-width:600px){
+  #nav-inner{height:auto !important;padding:16px !important;flex-wrap:wrap;row-gap:12px;}
+  h1{font-size:2rem !important;}
+}
+</style>
+</helmet>
+
+<header data-screen-label="Nav" style="position:fixed;top:0;left:0;right:0;width:100%;z-index:60;background:rgba(255,255,255,0.97);backdrop-filter:blur(8px);border-bottom:1px solid #e3e7eb;">
+  <div id="nav-inner" class="rspad" style="max-width:1240px;margin:0 auto;padding:0 32px;height:76px;display:flex;align-items:center;justify-content:space-between;gap:32px;">
+    <a href="index.dc.html" style="display:flex;align-items:center;"><img src="logo.svg" alt="FinAdWorks" style="height:60px;display:block;margin:-8px 0;"></a>
+    <nav id="nav-links" style="display:flex;align-items:center;gap:36px;">
+      <a href="index.dc.html" style="font-size:0.8rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#5a6672;padding:4px 0;" style-hover="color:#0A213D;">Home</a>
+      <a href="about.dc.html" style="font-size:0.8rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#5a6672;padding:4px 0;" style-hover="color:#0A213D;">About</a>
+      <a href="services.dc.html" style="font-size:0.8rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#5a6672;padding:4px 0;" style-hover="color:#0A213D;">Services</a>
+      <a href="pricing.dc.html" style="font-size:0.8rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#5a6672;padding:4px 0;" style-hover="color:#0A213D;">Pricing</a>
+      <a href="contact.dc.html" style="font-size:0.8rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#0A213D;border-bottom:2px solid #1A69B3;padding:4px 0;">Contact</a>
+      <a href="contact.dc.html" style="font-size: 0.85rem; font-weight: 600; color: #FFFFFF; display: flex; align-items: center; gap: 8px; background-color: #1A69B3; padding-top: 8px; padding-right: 16px; padding-bottom: 8px; padding-left: 16px" style-hover="color:#0A213D;">Get started <span style="font-size: 1rem; padding-top: 8px; padding-right: 8px; padding-bottom: 8px; padding-left: 8px; margin-top: -5px">→</span></a>
+    </nav>
+    <button id="hamburger-btn" onClick="{{ toggleMenu }}" aria-label="Menu" style="display:none;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;background:none;border:none;cursor:pointer;padding:0;flex-shrink:0;">
+      <span style="display:block;width:22px;height:2px;background:#0A213D;"></span>
+      <span style="display:block;width:22px;height:2px;background:#0A213D;"></span>
+      <span style="display:block;width:22px;height:2px;background:#0A213D;"></span>
+    </button>
+  </div>
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <nav style="display:flex;flex-direction:column;background:#ffffff;border-top:1px solid #e3e7eb;padding:12px 24px 24px;gap:4px;">
+    <a href="index.dc.html" onClick="{{ closeMenu }}" style="padding:14px 4px;font-size:0.95rem;font-weight:500;color:#404b57;border-bottom:1px solid #eef1f3;">Home</a>
+    <a href="about.dc.html" onClick="{{ closeMenu }}" style="padding:14px 4px;font-size:0.95rem;font-weight:500;color:#404b57;border-bottom:1px solid #eef1f3;">About</a>
+    <a href="services.dc.html" onClick="{{ closeMenu }}" style="padding:14px 4px;font-size:0.95rem;font-weight:500;color:#404b57;border-bottom:1px solid #eef1f3;">Services</a>
+    <a href="pricing.dc.html" onClick="{{ closeMenu }}" style="padding:14px 4px;font-size:0.95rem;font-weight:500;color:#404b57;border-bottom:1px solid #eef1f3;">Pricing</a>
+    <a href="contact.dc.html" onClick="{{ closeMenu }}" style="padding:14px 4px;font-size:0.95rem;font-weight:600;color:#0A213D;border-bottom:1px solid #eef1f3;">Contact</a>
+    <a href="contact.dc.html" onClick="{{ closeMenu }}" style="margin-top:8px;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#1A69B3;color:#ffffff;padding:14px;font-weight:600;font-size:0.95rem;">Get started →</a>
+  </nav>
+  </sc-if>
+</header>
+
+<section data-screen-label="Page hero" style="background:#051C2C;color:#ffffff;padding:90px 0 80px;">
+  <div class="rspad" style="max-width:1240px;margin:0 auto;padding:0 32px;">
+    <p style="font-size:0.78rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#7fb0dc;">Get in touch</p>
+    <h1 style="font-family:'Source Serif 4',serif;font-weight:400;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.15;max-width:820px;margin-top:24px;color:#ffffff;">Let's build your digital presence.</h1>
+    <div style="width:64px;height:3px;background:#1A69B3;margin:32px 0;"></div>
+    <p style="font-size:1.05rem;color:#b9c8d4;max-width:620px;line-height:1.7;">Tell us a little about your business and we'll be in touch to talk through the package and next steps.</p>
+  </div>
+</section>
+
+<section data-screen-label="How it works" id="how" style="padding:100px 0;background:#f6f7f8;">
+  <div id="how-grid" class="rspad" style="max-width:1240px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:0.8fr 1.2fr;gap:80px;align-items:start;">
+    <div style="position:sticky;top:110px;">
+      <p style="font-size:0.78rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#1A69B3;">Process</p>
+      <h2 style="font-family:'Source Serif 4',serif;font-weight:400;font-size:clamp(1.9rem,3vw,2.5rem);color:#0A213D;margin-top:20px;line-height:1.2;">How it works.</h2>
+      <p style="color:#5a6672;margin-top:20px;line-height:1.7;">Six steps from first conversation to leads landing in your inbox.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;">
+      <div style="display:grid;grid-template-columns:72px 1fr;gap:28px;padding:30px 0;border-top:1px solid #d5dade;">
+        <div style="font-family:'Source Serif 4',serif;font-size:1.5rem;color:#1A69B3;">01</div>
+        <div><h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.15rem;color:#0A213D;">Initial consultation</h3><p style="color:#5a6672;font-size:0.95rem;margin-top:8px;line-height:1.7;">We understand your business, services, and target audience.</p></div>
+      </div>
+      <div style="display:grid;grid-template-columns:72px 1fr;gap:28px;padding:30px 0;border-top:1px solid #d5dade;">
+        <div style="font-family:'Source Serif 4',serif;font-size:1.5rem;color:#1A69B3;">02</div>
+        <div>
+          <h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.15rem;color:#0A213D;">Domain &amp; email setup</h3>
+          <p style="color:#5a6672;font-size:0.95rem;margin-top:8px;line-height:1.7;">If you already own a domain, simply provide us with access. If not, we'll help you register one in your own ownership. We also help create a dedicated account for managing:</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">Website</span>
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">Facebook</span>
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">Instagram</span>
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">LinkedIn</span>
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">YouTube</span>
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">Google Business Profile</span>
+            <span style="border:1px solid #c3cdd5;padding:5px 14px;font-size:0.78rem;color:#404b57;">Google Ads</span>
+          </div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:72px 1fr;gap:28px;padding:30px 0;border-top:1px solid #d5dade;">
+        <div style="font-family:'Source Serif 4',serif;font-size:1.5rem;color:#1A69B3;">03</div>
+        <div><h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.15rem;color:#0A213D;">Website development</h3><p style="color:#5a6672;font-size:0.95rem;margin-top:8px;line-height:1.7;">Our team designs and develops your professional financial services website.</p></div>
+      </div>
+      <div style="display:grid;grid-template-columns:72px 1fr;gap:28px;padding:30px 0;border-top:1px solid #d5dade;">
+        <div style="font-family:'Source Serif 4',serif;font-size:1.5rem;color:#1A69B3;">04</div>
+        <div><h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.15rem;color:#0A213D;">Social media setup</h3><p style="color:#5a6672;font-size:0.95rem;margin-top:8px;line-height:1.7;">We create and optimise all your business profiles with consistent branding.</p></div>
+      </div>
+      <div style="display:grid;grid-template-columns:72px 1fr;gap:28px;padding:30px 0;border-top:1px solid #d5dade;">
+        <div style="font-family:'Source Serif 4',serif;font-size:1.5rem;color:#1A69B3;">05</div>
+        <div><h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.15rem;color:#0A213D;">Digital marketing</h3><p style="color:#5a6672;font-size:0.95rem;margin-top:8px;line-height:1.7;">We launch Google Ads and Meta advertising campaigns to build your online visibility and attract potential clients.</p></div>
+      </div>
+      <div style="display:grid;grid-template-columns:72px 1fr;gap:28px;padding:30px 0;border-top:1px solid #d5dade;border-bottom:1px solid #d5dade;">
+        <div style="font-family:'Source Serif 4',serif;font-size:1.5rem;color:#1A69B3;">06</div>
+        <div><h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.15rem;color:#0A213D;">Lead generation</h3><p style="color:#5a6672;font-size:0.95rem;margin-top:8px;line-height:1.7;">Leads generated through your website and advertising campaigns are delivered directly to your email inbox, so you can contact prospects promptly.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Contact form" style="padding:100px 0;">
+  <div id="contact-grid" class="rspad" style="max-width:1240px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1.1fr 0.9fr;gap:80px;align-items:start;">
+    <div>
+      <p style="font-size:0.78rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#1A69B3;">Contact</p>
+      <h2 style="font-family:'Source Serif 4',serif;font-weight:400;font-size:clamp(1.9rem,3vw,2.5rem);color:#0A213D;margin:20px 0 36px;line-height:1.2;">Tell us about your business.</h2>
+      <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+        <div style="border:1px solid #1A69B3;background:#eef3f8;padding:28px 32px;">
+          <h3 style="font-family:'Source Serif 4',serif;font-weight:600;font-size:1.2rem;color:#0A213D;">Thank you — enquiry received.</h3>
+          <p style="color:#404b57;font-size:0.95rem;margin-top:10px;line-height:1.7;">This is a static demo form. Connect it to your email or CRM before publishing.</p>
+        </div>
+      </sc-if>
+      <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+      <form onSubmit="{{ onSubmit }}" style="display:flex;flex-direction:column;gap:22px;">
+        <div class="form-2col" style="display:grid;grid-template-columns:1fr 1fr;gap:22px;">
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="name" style="font-size:0.8rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#0A213D;">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required="required" style="padding:13px 16px;border:1px solid #c3cdd5;font-family:'Public Sans',sans-serif;font-size:0.95rem;color:#1a2530;background:#ffffff;border-radius:0;">
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="firm" style="font-size:0.8rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#0A213D;">Firm / business name</label>
+            <input type="text" id="firm" name="firm" placeholder="Smith Financial Planning" style="padding:13px 16px;border:1px solid #c3cdd5;font-family:'Public Sans',sans-serif;font-size:0.95rem;color:#1a2530;background:#ffffff;border-radius:0;">
+          </div>
+        </div>
+        <div class="form-2col" style="display:grid;grid-template-columns:1fr 1fr;gap:22px;">
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="email" style="font-size:0.8rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#0A213D;">Email address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required="required" style="padding:13px 16px;border:1px solid #c3cdd5;font-family:'Public Sans',sans-serif;font-size:0.95rem;color:#1a2530;background:#ffffff;border-radius:0;">
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="phone" style="font-size:0.8rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#0A213D;">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+44 7000 000000" style="padding:13px 16px;border:1px solid #c3cdd5;font-family:'Public Sans',sans-serif;font-size:0.95rem;color:#1a2530;background:#ffffff;border-radius:0;">
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <label for="message" style="font-size:0.8rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#0A213D;">Tell us about your business</label>
+          <textarea id="message" name="message" rows="5" placeholder="What do you do, and what would you like your website and digital marketing to achieve?" style="padding:13px 16px;border:1px solid #c3cdd5;font-family:'Public Sans',sans-serif;font-size:0.95rem;color:#1a2530;background:#ffffff;resize:vertical;border-radius:0;"></textarea>
+        </div>
+        <button type="submit" style="align-self:flex-start;display:inline-flex;align-items:center;gap:10px;background:#1A69B3;color:#ffffff;padding:16px 36px;font-weight:600;font-size:0.95rem;border:none;cursor:pointer;font-family:'Public Sans',sans-serif;" style-hover="background:#14538e;">Send enquiry <span>→</span></button>
+      </form>
+      </sc-if>
+    </div>
+    <div id="contact-info" style="border-left:1px solid #e3e7eb;padding-left:56px;display:flex;flex-direction:column;">
+      <div style="padding:24px 0;border-bottom:1px solid #e3e7eb;">
+        <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A69B3;">Email</p>
+        <a href="mailto:hello@finadworks.com" style="display:block;font-size:1rem;color:#0A213D;font-weight:500;margin-top:8px;" style-hover="color:#1A69B3;">hello@finadworks.com</a>
+      </div>
+      <div style="padding:24px 0;border-bottom:1px solid #e3e7eb;">
+        <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A69B3;">United Kingdom office</p>
+        <p style="font-size:0.8rem;color:#5a6672;margin-top:14px;">Phone</p>
+        <a href="tel:+447765826465" style="display:block;font-size:1rem;color:#0A213D;font-weight:500;margin-top:4px;" style-hover="color:#1A69B3;">+44 7765 826 465</a>
+        <p style="font-size:0.8rem;color:#5a6672;margin-top:14px;">Address</p>
+        <p style="font-size:1rem;color:#0A213D;font-weight:500;margin-top:4px;line-height:1.6;">Profile West<br>950 Great West Road<br>Brentford<br>England<br>TW8 9ES</p>
+      </div>
+      <div style="padding:24px 0;border-bottom:1px solid #e3e7eb;">
+        <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A69B3;">India office</p>
+        <p style="font-size:0.8rem;color:#5a6672;margin-top:14px;">Phone</p>
+        <a href="tel:+919605406435" style="display:block;font-size:1rem;color:#0A213D;font-weight:500;margin-top:4px;" style-hover="color:#1A69B3;">+91 9605 406 435</a>
+        <p style="font-size:0.8rem;color:#5a6672;margin-top:14px;">Address</p>
+        <p style="font-size:1rem;color:#0A213D;font-weight:500;margin-top:4px;line-height:1.6;">9C, Heavenly Plaza<br>Vazhakkala<br>Ernakulam<br>Kerala 682021</p>
+      </div>
+      <div style="padding:24px 0;">
+        <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#1A69B3;">Response time</p>
+        <p style="font-size:1rem;color:#0A213D;font-weight:500;margin-top:8px;">We usually reply within one business day</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="CTA" style="background:#051C2C;color:#ffffff;padding:100px 0;">
+  <div id="cta-inner" class="rspad" style="max-width:1240px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;gap:48px;flex-wrap:wrap;">
+    <div style="max-width:640px;">
+      <h2 style="font-family:'Source Serif 4',serif;font-weight:400;font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.2;color:#ffffff;">Prefer to talk first? Book a free consultation.</h2>
+      <p style="color:#b9c8d4;margin-top:18px;line-height:1.7;">We'll walk through your current digital presence and where the quickest wins are.</p>
+    </div>
+    <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap;">
+      <a href="mailto:hello@finadworks.com" style="display:inline-flex;align-items:center;gap:10px;background:#1A69B3;color:#ffffff;padding:16px 32px;font-weight:600;font-size:0.95rem;" style-hover="background:#14538e;color:#ffffff;">Email us directly <span>→</span></a>
+      <a href="pricing.dc.html" style="color:#ffffff;font-weight:600;border-bottom:1px solid rgba(255,255,255,0.4);padding-bottom:3px;" style-hover="color:#7fb0dc;">View pricing</a>
+    </div>
+  </div>
+</section>
+
+<footer data-screen-label="Footer" style="background:#041624;color:#8fa4b5;padding:56px 0 40px;">
+  <div class="rspad" style="max-width:1240px;margin:0 auto;padding:0 32px;">
+    <div id="footer-inner" style="display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px;align-items:start;">
+      <div>
+        <img src="logo-white.png" alt="FinAdWorks" style="height:44px;display:block;">
+        <p style="font-size:0.85rem;margin-top:12px;max-width:320px;line-height:1.6;">Professional digital solutions for the financial services industry.</p>
+      </div>
+      <div>
+        <p style="font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#ffffff;margin-bottom:16px;">Contact office</p>
+        <div style="position:relative;max-width:220px;">
+          <button onClick="{{ toggleCountry }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.15);color:#ffffff;padding:10px 14px;font-size:0.85rem;font-family:'Public Sans',sans-serif;cursor:pointer;">
+            <span>{{ countryLabel }}</span>
+            <span style="width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid #8fa4b5;"></span>
+          </button>
+          <sc-if value="{{ countryOpen }}" hint-placeholder-val="{{ false }}">
+            <div style="position:absolute;top:calc(100% + 6px);left:0;right:0;background:#0a1c2c;border:1px solid rgba(255,255,255,0.15);z-index:10;">
+              <sc-for list="{{ countryOptions }}" as="c" hint-placeholder-count="2">
+                <button onClick="{{ c.select }}" style="display:block;width:100%;text-align:left;background:none;border:none;color:#dbe6ef;padding:10px 14px;font-size:0.85rem;cursor:pointer;font-family:'Public Sans',sans-serif;" style-hover="background:rgba(255,255,255,0.06);">{{ c.label }}</button>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+        <div style="margin-top:20px;opacity:{{ fadeOpacity }};transition:opacity .3s ease;">
+          <p style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:#68798c;">Phone</p>
+          <a href="{{ telHref }}" style="display:block;margin-top:4px;color:#ffffff;font-size:0.92rem;font-weight:500;" style-hover="color:#7fb0dc;">{{ phoneDisplay }}</a>
+          <p style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:#68798c;margin-top:18px;">Address</p>
+          <p style="margin-top:4px;font-size:0.85rem;line-height:1.6;color:#c5d3de;white-space:pre-line;">{{ addressText }}</p>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#ffffff;margin-bottom:16px;">Quick links</p>
+        <nav style="display:flex;flex-direction:column;gap:12px;">
+          <a href="index.dc.html" style="color:#c5d3de;font-size:0.85rem;" style-hover="color:#ffffff;">Home</a>
+          <a href="about.dc.html" style="color:#c5d3de;font-size:0.85rem;" style-hover="color:#ffffff;">About</a>
+          <a href="services.dc.html" style="color:#c5d3de;font-size:0.85rem;" style-hover="color:#ffffff;">Services</a>
+          <a href="pricing.dc.html" style="color:#c5d3de;font-size:0.85rem;" style-hover="color:#ffffff;">Pricing</a>
+          <a href="contact.dc.html" style="color:#c5d3de;font-size:0.85rem;" style-hover="color:#ffffff;">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,0.1);margin-top:40px;padding-top:24px;font-size:0.78rem;">© 2026 FinAdWorks. All rights reserved.</div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const COUNTRIES = {
+  uk: { label: 'United Kingdom', phone: '+44 7765 826 465', tel: 'tel:+447765826465', address: 'Profile West\n950 Great West Road\nBrentford\nEngland\nTW8 9ES' },
+  india: { label: 'India', phone: '+91 9605 406 435', tel: 'tel:+919605406435', address: '9C, Heavenly Plaza\nVazhakkala\nErnakulam\nKerala 682021' },
+};
+
+class Component extends DCLogic {
+  state = { sent: false, menuOpen: false, footerCountry: 'uk', footerCountryOpen: false, footerFading: false };
+  selectCountry(key) {
+    this.setState({ footerFading: true, footerCountryOpen: false });
+    setTimeout(() => this.setState({ footerCountry: key, footerFading: false }), 200);
+  }
+  renderVals() {
+    const c = COUNTRIES[this.state.footerCountry];
+    return {
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      onSubmit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
+      menuOpen: this.state.menuOpen,
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      countryLabel: c.label,
+      countryOpen: this.state.footerCountryOpen,
+      toggleCountry: () => this.setState(s => ({ footerCountryOpen: !s.footerCountryOpen })),
+      countryOptions: Object.keys(COUNTRIES).map(k => ({ label: COUNTRIES[k].label, select: () => this.selectCountry(k) })),
+      telHref: c.tel,
+      phoneDisplay: c.phone,
+      addressText: c.address,
+      fadeOpacity: this.state.footerFading ? 0 : 1,
+    };
+  }
+}
+</script>
+</body>
+</html>

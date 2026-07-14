@@ -1,0 +1,1777 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="./support.js"></script>
+  </head>
+  <body>
+    <x-dc>
+      <helmet>
+        <title>FinAdWorks | Digital Growth for Financial Professionals</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin=""
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap"
+          rel="stylesheet"
+        />
+        <style>
+          body {
+            margin: 0;
+            padding-top: 76px;
+            background: #ffffff;
+            color: #1a2530;
+            font-family: 'Public Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.6;
+          }
+          a {
+            color: #1a69b3;
+            text-decoration: none;
+          }
+          a:hover {
+            color: #0a213d;
+          }
+          h1,
+          h2,
+          h3,
+          h4,
+          p,
+          ul {
+            margin: 0;
+          }
+          @media (max-width: 900px) {
+            #nav-links {
+              gap: 18px;
+              flex-wrap: wrap;
+              justify-content: flex-end;
+              row-gap: 12px;
+            }
+            #hero-inner {
+              padding: 70px 24px 60px !important;
+              grid-template-columns: 1fr !important;
+              gap: 36px !important;
+            }
+            #hero-stats {
+              grid-template-columns: repeat(2, 1fr) !important;
+            }
+            #problem-grid {
+              grid-template-columns: 1fr !important;
+              gap: 48px !important;
+            }
+            #services-grid {
+              grid-template-columns: repeat(2, 1fr) !important;
+            }
+            #pricing-grid {
+              grid-template-columns: 1fr !important;
+            }
+            .testi-slide {
+              grid-template-columns: 1fr !important;
+              gap: 36px !important;
+            }
+            #testi-prev,
+            #testi-next {
+              display: none !important;
+            }
+            #cta-inner {
+              flex-direction: column;
+              align-items: flex-start !important;
+            }
+            #footer-inner {
+              grid-template-columns: 1fr !important;
+              gap: 36px !important;
+            }
+            .rspad {
+              padding-left: 24px !important;
+              padding-right: 24px !important;
+            }
+            #nav-links {
+              display: none !important;
+            }
+            #hamburger-btn {
+              display: flex !important;
+            }
+          }
+          @media (max-width: 600px) {
+            #hero-stats > div {
+              padding-left: 0 !important;
+              padding-right: 0 !important;
+              border-right: none !important;
+            }
+            #nav-inner {
+              height: auto !important;
+              padding: 16px !important;
+              flex-wrap: wrap;
+              row-gap: 12px;
+            }
+            #services-grid {
+              grid-template-columns: 1fr !important;
+            }
+            #hero-stats {
+              grid-template-columns: 1fr !important;
+            }
+            h1 {
+              font-size: 2rem !important;
+            }
+          }
+          @media (max-width: 767px) {
+            #pricing-summary-grid {
+              grid-template-columns: 1fr !important;
+              gap: 40px !important;
+            }
+          }
+          @media (max-width: 767px) and (min-width: 481px) {
+            #pricing-grid {
+              grid-template-columns: 1fr 1fr !important;
+            }
+          }
+          @media (max-width: 480px) {
+            #pricing-grid {
+              grid-template-columns: 1fr !important;
+            }
+          }
+        </style>
+      </helmet>
+
+      <header
+        data-screen-label="Nav"
+        style="
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          width: 100%;
+          z-index: 60;
+          background: rgba(255, 255, 255, 0.97);
+          backdrop-filter: blur(8px);
+          border-bottom: 1px solid #e3e7eb;
+        "
+      >
+        <div
+          id="nav-inner"
+          class="rspad"
+          style="
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 32px;
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px;
+          "
+        >
+          <a href="index.dc.html" style="display: flex; align-items: center"
+            ><img
+              src="logo.svg"
+              alt="FinAdWorks"
+              style="height: 60px; display: block; margin: -8px 0"
+          /></a>
+          <nav
+            id="nav-links"
+            style="display: flex; align-items: center; gap: 36px"
+          >
+            <a
+              href="index.dc.html"
+              style="
+                font-size: 0.8rem;
+                font-weight: 600;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: #0a213d;
+                border-bottom: 2px solid #1a69b3;
+                padding: 4px 0;
+              "
+              >Home</a
+            >
+            <a
+              href="about.dc.html"
+              style="
+                font-size: 0.8rem;
+                font-weight: 500;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: #5a6672;
+                padding: 4px 0;
+              "
+              style-hover="color:#0A213D;"
+              >About</a
+            >
+            <a
+              href="services.dc.html"
+              style="
+                font-size: 0.8rem;
+                font-weight: 500;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: #5a6672;
+                padding: 4px 0;
+              "
+              style-hover="color:#0A213D;"
+              >Services</a
+            >
+            <a
+              href="pricing.dc.html"
+              style="
+                font-size: 0.8rem;
+                font-weight: 500;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: #5a6672;
+                padding: 4px 0;
+              "
+              style-hover="color:#0A213D;"
+              >Pricing</a
+            >
+            <a
+              href="contact.dc.html"
+              style="
+                font-size: 0.8rem;
+                font-weight: 500;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: #5a6672;
+                padding: 4px 0;
+              "
+              style-hover="color:#0A213D;"
+              >Contact</a
+            >
+            <a
+              href="contact.dc.html"
+              style="
+                font-size: 0.85rem;
+                font-weight: 600;
+                color: #ffffff;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                background-color: #1a69b3;
+                padding-top: 8px;
+                padding-right: 16px;
+                padding-bottom: 8px;
+                padding-left: 16px;
+              "
+              style-hover="color:#0A213D;"
+              >Get started
+              <span
+                style="
+                  font-size: 1rem;
+                  padding-top: 8px;
+                  padding-right: 8px;
+                  padding-bottom: 8px;
+                  padding-left: 8px;
+                  margin-top: -5px;
+                "
+                >→</span
+              ></a
+            >
+          </nav>
+          <button
+            id="hamburger-btn"
+            onClick="{{ toggleMenu }}"
+            aria-label="Menu"
+            style="
+              display: none;
+              flex-direction: column;
+              justify-content: center;
+              gap: 5px;
+              width: 40px;
+              height: 40px;
+              background: none;
+              border: none;
+              cursor: pointer;
+              padding: 0;
+              flex-shrink: 0;
+            "
+          >
+            <span
+              style="
+                display: block;
+                width: 22px;
+                height: 2px;
+                background: #0a213d;
+              "
+            ></span>
+            <span
+              style="
+                display: block;
+                width: 22px;
+                height: 2px;
+                background: #0a213d;
+              "
+            ></span>
+            <span
+              style="
+                display: block;
+                width: 22px;
+                height: 2px;
+                background: #0a213d;
+              "
+            ></span>
+          </button>
+        </div>
+        <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+          <nav
+            style="
+              position: fixed;
+              top: 76px;
+              left: 0;
+              right: 0;
+              max-height: calc(100vh - 76px);
+              overflow-y: auto;
+              display: flex;
+              flex-direction: column;
+              background: #ffffff;
+              border-top: 1px solid #e3e7eb;
+              box-shadow: 0 16px 32px -12px rgba(10, 33, 61, 0.25);
+              padding: 12px 24px 24px;
+              gap: 4px;
+              z-index: 59;
+            "
+          >
+            <a
+              href="index.dc.html"
+              onClick="{{ closeMenu }}"
+              style="
+                padding: 14px 4px;
+                font-size: 0.95rem;
+                font-weight: 600;
+                color: #0a213d;
+                border-bottom: 1px solid #eef1f3;
+              "
+              >Home</a
+            >
+            <a
+              href="about.dc.html"
+              onClick="{{ closeMenu }}"
+              style="
+                padding: 14px 4px;
+                font-size: 0.95rem;
+                font-weight: 500;
+                color: #404b57;
+                border-bottom: 1px solid #eef1f3;
+              "
+              >About</a
+            >
+            <a
+              href="services.dc.html"
+              onClick="{{ closeMenu }}"
+              style="
+                padding: 14px 4px;
+                font-size: 0.95rem;
+                font-weight: 500;
+                color: #404b57;
+                border-bottom: 1px solid #eef1f3;
+              "
+              >Services</a
+            >
+            <a
+              href="pricing.dc.html"
+              onClick="{{ closeMenu }}"
+              style="
+                padding: 14px 4px;
+                font-size: 0.95rem;
+                font-weight: 500;
+                color: #404b57;
+                border-bottom: 1px solid #eef1f3;
+              "
+              >Pricing</a
+            >
+            <a
+              href="contact.dc.html"
+              onClick="{{ closeMenu }}"
+              style="
+                padding: 14px 4px;
+                font-size: 0.95rem;
+                font-weight: 500;
+                color: #404b57;
+                border-bottom: 1px solid #eef1f3;
+              "
+              >Contact</a
+            >
+            <a
+              href="contact.dc.html"
+              onClick="{{ closeMenu }}"
+              style="
+                margin-top: 8px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                background: #1a69b3;
+                color: #ffffff;
+                padding: 14px;
+                font-weight: 600;
+                font-size: 0.95rem;
+              "
+              >Get started →</a
+            >
+          </nav>
+        </sc-if>
+      </header>
+
+      <section
+        data-screen-label="Hero"
+        style="
+          background: #051c2c;
+          color: #ffffff;
+          border-width: 1px;
+          border-style: solid;
+          border-color: #000000;
+        "
+      >
+        <div
+          id="hero-inner"
+          class="rspad"
+          style="
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 110px 32px 90px;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 56px;
+            align-items: center;
+          "
+        >
+          <div>
+            <p
+              style="
+                font-size: 0.78rem;
+                font-weight: 600;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+                color: #7fb0dc;
+              "
+            >
+              Digital growth for financial professionals
+            </p>
+            <h1
+              style="
+                font-family: 'Source Serif 4', serif;
+                font-weight: 400;
+                font-size: clamp(2.6rem, 5vw, 4.2rem);
+                line-height: 1.12;
+                margin: 28px 0 0;
+                color: #ffffff;
+              "
+            >
+              Build trust. Generate qualified leads. Grow your financial
+              practice.
+            </h1>
+            <div
+              style="
+                width: 64px;
+                height: 3px;
+                background: #1a69b3;
+                margin: 36px 0;
+              "
+            ></div>
+            <p
+              style="
+                font-size: 1.1rem;
+                color: #b9c8d4;
+                max-width: 620px;
+                line-height: 1.7;
+              "
+            >
+              Today's clients search online before choosing a financial adviser.
+              Whether you're an IFA, wealth manager, mortgage adviser, or
+              planning firm — a professional digital presence is no longer
+              optional.
+            </p>
+            <div
+              style="
+                display: flex;
+                gap: 36px;
+                align-items: center;
+                margin-top: 44px;
+                flex-wrap: wrap;
+              "
+            >
+              <a
+                href="pricing.dc.html"
+                style="
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 10px;
+                  background: #1a69b3;
+                  color: #ffffff;
+                  padding: 16px 32px;
+                  font-weight: 600;
+                  font-size: 0.95rem;
+                "
+                style-hover="background:#14538e;color:#ffffff;"
+                >See pricing <span>→</span></a
+              >
+              <a
+                href="contact.dc.html#how"
+                style="
+                  color: #ffffff;
+                  font-weight: 600;
+                  font-size: 0.95rem;
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+                  padding-bottom: 3px;
+                "
+                style-hover="color:#7fb0dc;"
+                >How it works</a
+              >
+            </div>
+          </div>
+          <div>
+            <img
+              src="hero-right-img.png"
+              alt="FinAdWorks websites shown on laptop and phone with performance metrics"
+              style="width: 100%; height: auto; display: block"
+            />
+          </div>
+        </div>
+        <div style="border-top: 1px solid rgba(255, 255, 255, 0.15)">
+          <div
+            id="hero-stats"
+            class="rspad"
+            style="
+              max-width: 1240px;
+              margin: 0 auto;
+              padding: 0 32px;
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              align-items: start;
+            "
+          >
+            <div
+              style="
+                padding: 32px 32px 32px 0;
+                border-right: 1px solid rgba(255, 255, 255, 0.15);
+                box-sizing: border-box;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 2rem;
+                  font-weight: 600;
+                "
+              >
+                4–6
+              </div>
+              <div style="font-size: 0.82rem; color: #8fa4b5; margin-top: 4px">
+                Page website, every project
+              </div>
+            </div>
+            <div
+              style="
+                padding: 32px;
+                border-right: 1px solid rgba(255, 255, 255, 0.15);
+                box-sizing: border-box;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 2rem;
+                  font-weight: 600;
+                "
+              >
+                4
+              </div>
+              <div style="font-size: 0.82rem; color: #8fa4b5; margin-top: 4px">
+                Social platforms set up &amp; managed
+              </div>
+            </div>
+            <div
+              style="
+                padding: 32px;
+                border-right: 1px solid rgba(255, 255, 255, 0.15);
+                box-sizing: border-box;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 2rem;
+                  font-weight: 600;
+                "
+              >
+                1
+              </div>
+              <div style="font-size: 0.82rem; color: #8fa4b5; margin-top: 4px">
+                Dedicated relationship manager
+              </div>
+            </div>
+            <div style="padding: 32px 0 32px 32px; box-sizing: border-box">
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 2rem;
+                  font-weight: 600;
+                "
+              >
+                3
+              </div>
+              <div style="font-size: 0.82rem; color: #8fa4b5; margin-top: 4px">
+                Posts designed &amp; published monthly
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-screen-label="The problem" style="padding: 110px 0">
+        <div
+          id="problem-grid"
+          class="rspad"
+          style="
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 32px;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 80px;
+            align-items: start;
+          "
+        >
+          <div>
+            <p
+              style="
+                font-size: 0.78rem;
+                font-weight: 600;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+                color: #1a69b3;
+              "
+            >
+              Why FinAdWorks
+            </p>
+            <h2
+              style="
+                font-family: 'Source Serif 4', serif;
+                font-weight: 400;
+                font-size: clamp(1.9rem, 3vw, 2.6rem);
+                line-height: 1.2;
+                color: #0a213d;
+                margin-top: 20px;
+              "
+            >
+              Most financial firms are leaving business on the table.
+            </h2>
+            <p style="color: #5a6672; margin-top: 24px; line-height: 1.7">
+              Across the financial professionals we work with, the same gaps
+              appear again and again — each one a missed enquiry.
+            </p>
+            <a
+              href="about.dc.html"
+              style="
+                display: inline-block;
+                margin-top: 28px;
+                font-weight: 600;
+                font-size: 0.95rem;
+                border-bottom: 1px solid #1a69b3;
+                padding-bottom: 3px;
+              "
+              >Read our story →</a
+            >
+          </div>
+          <div style="display: flex; flex-direction: column">
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 64px 1fr;
+                gap: 24px;
+                padding: 26px 0;
+                border-top: 1px solid #e3e7eb;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 1.3rem;
+                  color: #1a69b3;
+                "
+              >
+                01
+              </div>
+              <p style="font-weight: 500; color: #1a2530; align-self: center">
+                No professional website at all
+              </p>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 64px 1fr;
+                gap: 24px;
+                padding: 26px 0;
+                border-top: 1px solid #e3e7eb;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 1.3rem;
+                  color: #1a69b3;
+                "
+              >
+                02
+              </div>
+              <p style="font-weight: 500; color: #1a2530; align-self: center">
+                Outdated websites that fail to generate enquiries
+              </p>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 64px 1fr;
+                gap: 24px;
+                padding: 26px 0;
+                border-top: 1px solid #e3e7eb;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 1.3rem;
+                  color: #1a69b3;
+                "
+              >
+                03
+              </div>
+              <p style="font-weight: 500; color: #1a2530; align-self: center">
+                Little or no social media presence
+              </p>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 64px 1fr;
+                gap: 24px;
+                padding: 26px 0;
+                border-top: 1px solid #e3e7eb;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 1.3rem;
+                  color: #1a69b3;
+                "
+              >
+                04
+              </div>
+              <p style="font-weight: 500; color: #1a2530; align-self: center">
+                Missed opportunities to generate quality leads online
+              </p>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 64px 1fr;
+                gap: 24px;
+                padding: 26px 0;
+                border-top: 1px solid #e3e7eb;
+                border-bottom: 1px solid #e3e7eb;
+              "
+            >
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-size: 1.3rem;
+                  color: #1a69b3;
+                "
+              >
+                05
+              </div>
+              <p style="font-weight: 500; color: #1a2530; align-self: center">
+                Marketing spend without measurable returns
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <sc-if value="{{ showPhotoBanner }}" hint-placeholder-val="{{ true }}">
+        <section
+          data-screen-label="Photo banner"
+          style="position: relative; background: #051c2c; overflow: hidden"
+        >
+          <img
+            src="https://picsum.photos/seed/finadworks-team/1600/900"
+            alt="FinAdWorks team at work"
+            style="
+              width: 100%;
+              height: 460px;
+              object-fit: cover;
+              display: block;
+              opacity: 0.55;
+            "
+          />
+          <div
+            style="
+              position: absolute;
+              inset: 0;
+              background: linear-gradient(
+                90deg,
+                rgba(5, 28, 44, 0.95) 0%,
+                rgba(5, 28, 44, 0.6) 50%,
+                rgba(5, 28, 44, 0.15) 100%
+              );
+              display: flex;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                max-width: 1240px;
+                margin: 0 auto;
+                padding: 0 32px;
+                width: 100%;
+              "
+            >
+              <div style="max-width: 480px">
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    letter-spacing: 0.18em;
+                    text-transform: uppercase;
+                    color: #7fb0dc;
+                  "
+                >
+                  Delivered by real people
+                </p>
+                <h2
+                  style="
+                    font-family: 'Source Serif 4', serif;
+                    font-weight: 400;
+                    font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+                    line-height: 1.25;
+                    color: #ffffff;
+                    margin-top: 16px;
+                  "
+                >
+                  A team that understands financial services.
+                </h2>
+                <p style="color: #c5d3de; margin-top: 16px; line-height: 1.7">
+                  Your website, pages and campaigns are built by a dedicated
+                  team who specialise in the financial industry — not a generic
+                  agency handling every niche at once.
+                </p>
+                <a
+                  href="about.dc.html#team"
+                  style="
+                    display: inline-block;
+                    margin-top: 24px;
+                    color: #ffffff;
+                    font-weight: 600;
+                    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+                    padding-bottom: 3px;
+                  "
+                  style-hover="color:#7fb0dc;"
+                  >Meet the team →</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </sc-if>
+
+      <section
+        data-screen-label="Services"
+        style="padding: 110px 0; background: #f6f7f8"
+      >
+        <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px">
+          <p
+            style="
+              font-size: 0.78rem;
+              font-weight: 600;
+              letter-spacing: 0.18em;
+              text-transform: uppercase;
+              color: #1a69b3;
+            "
+          >
+            What we do
+          </p>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: flex-end;
+              gap: 40px;
+              flex-wrap: wrap;
+              margin-top: 20px;
+            "
+          >
+            <h2
+              style="
+                font-family: 'Source Serif 4', serif;
+                font-weight: 400;
+                font-size: clamp(1.9rem, 3vw, 2.6rem);
+                line-height: 1.2;
+                color: #0a213d;
+                max-width: 560px;
+              "
+            >
+              One coordinated monthly package.
+            </h2>
+            <a
+              href="services.dc.html"
+              style="
+                font-weight: 600;
+                font-size: 0.95rem;
+                border-bottom: 1px solid #1a69b3;
+                padding-bottom: 3px;
+                white-space: nowrap;
+              "
+              >Explore our services →</a
+            >
+          </div>
+          <div
+            id="services-grid"
+            style="
+              display: grid;
+              grid-template-columns: repeat(5, 1fr);
+              border-top: 1px solid #d5dade;
+              border-left: 1px solid #d5dade;
+              margin-top: 48px;
+            "
+          >
+            <a
+              href="services.dc.html"
+              style="
+                display: block;
+                padding: 32px 24px 40px;
+                border-right: 1px solid #d5dade;
+                border-bottom: 1px solid #d5dade;
+                background: #ffffff;
+                color: inherit;
+              "
+              style-hover="background:#eef3f8;"
+              ><div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  color: #1a69b3;
+                  font-size: 1rem;
+                "
+              >
+                01
+              </div>
+              <h3
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 1.15rem;
+                  color: #0a213d;
+                  margin-top: 14px;
+                  line-height: 1.3;
+                "
+              >
+                Website development
+              </h3></a
+            >
+            <a
+              href="services.dc.html"
+              style="
+                display: block;
+                padding: 32px 24px 40px;
+                border-right: 1px solid #d5dade;
+                border-bottom: 1px solid #d5dade;
+                background: #ffffff;
+                color: inherit;
+              "
+              style-hover="background:#eef3f8;"
+              ><div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  color: #1a69b3;
+                  font-size: 1rem;
+                "
+              >
+                02
+              </div>
+              <h3
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 1.15rem;
+                  color: #0a213d;
+                  margin-top: 14px;
+                  line-height: 1.3;
+                "
+              >
+                Social media setup
+              </h3></a
+            >
+            <a
+              href="services.dc.html"
+              style="
+                display: block;
+                padding: 32px 24px 40px;
+                border-right: 1px solid #d5dade;
+                border-bottom: 1px solid #d5dade;
+                background: #ffffff;
+                color: inherit;
+              "
+              style-hover="background:#eef3f8;"
+              ><div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  color: #1a69b3;
+                  font-size: 1rem;
+                "
+              >
+                03
+              </div>
+              <h3
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 1.15rem;
+                  color: #0a213d;
+                  margin-top: 14px;
+                  line-height: 1.3;
+                "
+              >
+                Monthly content &amp; posting
+              </h3></a
+            >
+            <a
+              href="services.dc.html"
+              style="
+                display: block;
+                padding: 32px 24px 40px;
+                border-right: 1px solid #d5dade;
+                border-bottom: 1px solid #d5dade;
+                background: #ffffff;
+                color: inherit;
+              "
+              style-hover="background:#eef3f8;"
+              ><div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  color: #1a69b3;
+                  font-size: 1rem;
+                "
+              >
+                04
+              </div>
+              <h3
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 1.15rem;
+                  color: #0a213d;
+                  margin-top: 14px;
+                  line-height: 1.3;
+                "
+              >
+                Digital advertising
+              </h3></a
+            >
+            <a
+              href="services.dc.html"
+              style="
+                display: block;
+                padding: 32px 24px 40px;
+                border-right: 1px solid #d5dade;
+                border-bottom: 1px solid #d5dade;
+                background: #ffffff;
+                color: inherit;
+              "
+              style-hover="background:#eef3f8;"
+              ><div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  color: #1a69b3;
+                  font-size: 1rem;
+                "
+              >
+                05
+              </div>
+              <h3
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 1.15rem;
+                  color: #0a213d;
+                  margin-top: 14px;
+                  line-height: 1.3;
+                "
+              >
+                Dedicated relationship manager
+              </h3></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section data-screen-label="Pricing summary" style="padding: 110px 0">
+        <div
+          id="pricing-summary-grid"
+          class="rspad"
+          style="
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 32px;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 80px;
+            align-items: start;
+          "
+        >
+          <div>
+            <p
+              style="
+                font-size: 0.78rem;
+                font-weight: 600;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+                color: #1a69b3;
+              "
+            >
+              Investment
+            </p>
+            <h2
+              style="
+                font-family: 'Source Serif 4', serif;
+                font-weight: 400;
+                font-size: clamp(1.9rem, 3vw, 2.6rem);
+                line-height: 1.2;
+                color: #0a213d;
+                margin-top: 20px;
+              "
+            >
+              Simple, transparent pricing.
+            </h2>
+            <p style="color: #5a6672; margin-top: 24px; line-height: 1.7">
+              One setup fee to get everything live, then a single monthly
+              retainer to keep it running and growing. No hidden charges.
+            </p>
+            <a
+              href="pricing.dc.html"
+              style="
+                display: inline-block;
+                margin-top: 28px;
+                font-weight: 600;
+                font-size: 0.95rem;
+                border-bottom: 1px solid #1a69b3;
+                padding-bottom: 3px;
+              "
+              >Full pricing details →</a
+            >
+          </div>
+          <div
+            id="pricing-grid"
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 0;
+              border: 1px solid #e3e7eb;
+            "
+          >
+            <div style="padding: 40px 36px; border-right: 1px solid #e3e7eb">
+              <p
+                style="
+                  font-size: 0.72rem;
+                  font-weight: 700;
+                  letter-spacing: 0.14em;
+                  text-transform: uppercase;
+                  color: #1a69b3;
+                "
+              >
+                One-time setup
+              </p>
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 3rem;
+                  color: #0a213d;
+                  margin-top: 16px;
+                "
+              >
+                £1,000
+              </div>
+              <p
+                style="
+                  color: #5a6672;
+                  font-size: 0.9rem;
+                  margin-top: 14px;
+                  line-height: 1.6;
+                "
+              >
+                Website, social media setup &amp; initial marketing
+                configuration.
+              </p>
+            </div>
+            <div
+              style="padding: 40px 36px; background: #051c2c; color: #ffffff"
+            >
+              <p
+                style="
+                  font-size: 0.72rem;
+                  font-weight: 700;
+                  letter-spacing: 0.14em;
+                  text-transform: uppercase;
+                  color: #7fb0dc;
+                "
+              >
+                Monthly retainer
+              </p>
+              <div
+                style="
+                  font-family: 'Source Serif 4', serif;
+                  font-weight: 600;
+                  font-size: 3rem;
+                  margin-top: 16px;
+                "
+              >
+                £500<span
+                  style="
+                    font-family: 'Public Sans', sans-serif;
+                    font-size: 1rem;
+                    font-weight: 400;
+                    color: #8fa4b5;
+                  "
+                  >/month</span
+                >
+              </div>
+              <p
+                style="
+                  color: #b9c8d4;
+                  font-size: 0.9rem;
+                  margin-top: 14px;
+                  line-height: 1.6;
+                "
+              >
+                Ongoing management, posting, ads &amp; your dedicated
+                relationship manager.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <sc-if value="{{ showTestimonials }}" hint-placeholder-val="{{ true }}">
+        <section
+          data-screen-label="Testimonials"
+          style="padding: 110px 0; background: #f6f7f8"
+        >
+          <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px">
+            <p
+              style="
+                font-size: 0.78rem;
+                font-weight: 600;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+                color: #1a69b3;
+              "
+            >
+              Client perspectives
+            </p>
+            <h2
+              style="
+                font-family: 'Source Serif 4', serif;
+                font-weight: 400;
+                font-size: clamp(1.9rem, 3vw, 2.6rem);
+                color: #0a213d;
+                margin-top: 20px;
+              "
+            >
+              What financial professionals say.
+            </h2>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 24px;
+                margin-top: 56px;
+              "
+            >
+              <button
+                id="testi-prev"
+                onClick="{{ goPrev }}"
+                aria-label="Previous testimonials"
+                style="
+                  flex-shrink: 0;
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 50%;
+                  border: 1px solid #d5dade;
+                  background: #ffffff;
+                  color: #0a213d;
+                  font-size: 1.1rem;
+                  cursor: pointer;
+                "
+                style-hover="border-color:#1A69B3;color:#1A69B3;"
+              >
+                ←
+              </button>
+              <div
+                id="testi-viewport"
+                onPointerDown="{{ onDragStart }}"
+                onPointerUp="{{ onDragEnd }}"
+                style="
+                  overflow: hidden;
+                  flex: 1;
+                  touch-action: pan-y;
+                  cursor: grab;
+                "
+              >
+                <div
+                  style="display:flex;width:{{ trackWidthPct }}%;transform:translateX({{ trackTransformPct }}%);transition:transform .5s cubic-bezier(.4,0,.2,1);"
+                >
+                  <sc-for list="{{ pages }}" as="pg" hint-placeholder-count="2">
+                    <div class="testi-slide" style="{{ pg.slideStyle }}">
+                      <sc-for
+                        list="{{ pg.items }}"
+                        as="t"
+                        hint-placeholder-count="3"
+                      >
+                        <div
+                          style="
+                            border-top: 2px solid #0a213d;
+                            padding-top: 28px;
+                          "
+                        >
+                          <p
+                            style="
+                              font-family: 'Source Serif 4', serif;
+                              font-size: 1.1rem;
+                              line-height: 1.6;
+                              color: #1a2530;
+                            "
+                          >
+                            {{ t.quote }}
+                          </p>
+                          <p
+                            style="
+                              margin-top: 22px;
+                              font-weight: 600;
+                              font-size: 0.9rem;
+                              color: #0a213d;
+                            "
+                          >
+                            {{ t.name }}
+                          </p>
+                          <p style="font-size: 0.82rem; color: #5a6672">
+                            {{ t.role }}
+                          </p>
+                        </div>
+                      </sc-for>
+                    </div>
+                  </sc-for>
+                </div>
+              </div>
+              <button
+                id="testi-next"
+                onClick="{{ goNext }}"
+                aria-label="Next testimonials"
+                style="
+                  flex-shrink: 0;
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 50%;
+                  border: 1px solid #d5dade;
+                  background: #ffffff;
+                  color: #0a213d;
+                  font-size: 1.1rem;
+                  cursor: pointer;
+                "
+                style-hover="border-color:#1A69B3;color:#1A69B3;"
+              >
+                →
+              </button>
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+                margin-top: 36px;
+              "
+            >
+              <sc-for list="{{ pageDots }}" as="d" hint-placeholder-count="2">
+                <button
+                  onClick="{{ d.select }}"
+                  aria-label="Go to slide"
+                  style="width:9px;height:9px;border-radius:50%;border:none;cursor:pointer;padding:0;background:{{ d.color }};"
+                ></button>
+              </sc-for>
+            </div>
+          </div>
+        </section>
+      </sc-if>
+
+      <section
+        data-screen-label="CTA"
+        style="background: #051c2c; color: #ffffff; padding: 100px 0"
+      >
+        <div
+          id="cta-inner"
+          class="rspad"
+          style="
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 48px;
+            flex-wrap: wrap;
+          "
+        >
+          <div style="max-width: 640px">
+            <h2
+              style="
+                font-family: 'Source Serif 4', serif;
+                font-weight: 400;
+                font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+                line-height: 1.2;
+                color: #ffffff;
+              "
+            >
+              Ready to grow your financial business?
+            </h2>
+            <p style="color: #b9c8d4; margin-top: 18px; line-height: 1.7">
+              Create a professional online presence that builds trust and
+              generates quality leads.
+            </p>
+          </div>
+          <div
+            style="
+              display: flex;
+              gap: 28px;
+              align-items: center;
+              flex-wrap: wrap;
+            "
+          >
+            <a
+              href="contact.dc.html"
+              style="
+                display: inline-flex;
+                align-items: center;
+                gap: 10px;
+                background: #1a69b3;
+                color: #ffffff;
+                padding: 16px 32px;
+                font-weight: 600;
+                font-size: 0.95rem;
+              "
+              style-hover="background:#14538e;color:#ffffff;"
+              >Talk to us <span>→</span></a
+            >
+            <a
+              href="pricing.dc.html"
+              style="
+                color: #ffffff;
+                font-weight: 600;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+                padding-bottom: 3px;
+              "
+              style-hover="color:#7fb0dc;"
+              >View pricing</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <footer
+        data-screen-label="Footer"
+        style="background: #041624; color: #8fa4b5; padding: 56px 0 40px"
+      >
+        <div
+          class="rspad"
+          style="max-width: 1240px; margin: 0 auto; padding: 0 32px"
+        >
+          <div
+            id="footer-inner"
+            style="
+              display: grid;
+              grid-template-columns: 1.2fr 1fr 1fr;
+              gap: 48px;
+              align-items: start;
+            "
+          >
+            <div>
+              <img
+                src="logo-white.png"
+                alt="FinAdWorks"
+                style="height: 44px; display: block"
+              />
+              <p
+                style="
+                  font-size: 0.85rem;
+                  margin-top: 12px;
+                  max-width: 320px;
+                  line-height: 1.6;
+                "
+              >
+                Professional digital solutions for the financial services
+                industry.
+              </p>
+            </div>
+            <div>
+              <p
+                style="
+                  font-size: 0.78rem;
+                  font-weight: 700;
+                  letter-spacing: 0.1em;
+                  text-transform: uppercase;
+                  color: #ffffff;
+                  margin-bottom: 16px;
+                "
+              >
+                Contact office
+              </p>
+              <div style="position: relative; max-width: 220px">
+                <button
+                  onClick="{{ toggleCountry }}"
+                  style="
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 10px;
+                    background: rgba(255, 255, 255, 0.06);
+                    border: 1px solid rgba(255, 255, 255, 0.15);
+                    color: #ffffff;
+                    padding: 10px 14px;
+                    font-size: 0.85rem;
+                    font-family: 'Public Sans', sans-serif;
+                    cursor: pointer;
+                  "
+                >
+                  <span>{{ countryLabel }}</span>
+                  <span
+                    style="
+                      width: 0;
+                      height: 0;
+                      border-left: 4px solid transparent;
+                      border-right: 4px solid transparent;
+                      border-top: 5px solid #8fa4b5;
+                    "
+                  ></span>
+                </button>
+                <sc-if
+                  value="{{ countryOpen }}"
+                  hint-placeholder-val="{{ false }}"
+                >
+                  <div
+                    style="
+                      position: absolute;
+                      top: calc(100% + 6px);
+                      left: 0;
+                      right: 0;
+                      background: #0a1c2c;
+                      border: 1px solid rgba(255, 255, 255, 0.15);
+                      z-index: 10;
+                    "
+                  >
+                    <sc-for
+                      list="{{ countryOptions }}"
+                      as="c"
+                      hint-placeholder-count="2"
+                    >
+                      <button
+                        onClick="{{ c.select }}"
+                        style="
+                          display: block;
+                          width: 100%;
+                          text-align: left;
+                          background: none;
+                          border: none;
+                          color: #dbe6ef;
+                          padding: 10px 14px;
+                          font-size: 0.85rem;
+                          cursor: pointer;
+                          font-family: 'Public Sans', sans-serif;
+                        "
+                        style-hover="background:rgba(255,255,255,0.06);"
+                      >
+                        {{ c.label }}
+                      </button>
+                    </sc-for>
+                  </div>
+                </sc-if>
+              </div>
+              <div
+                style="margin-top:20px;opacity:{{ fadeOpacity }};transition:opacity .3s ease;"
+              >
+                <p
+                  style="
+                    font-size: 0.72rem;
+                    text-transform: uppercase;
+                    letter-spacing: 0.08em;
+                    color: #68798c;
+                  "
+                >
+                  Phone
+                </p>
+                <a
+                  href="{{ telHref }}"
+                  style="
+                    display: block;
+                    margin-top: 4px;
+                    color: #ffffff;
+                    font-size: 0.92rem;
+                    font-weight: 500;
+                  "
+                  style-hover="color:#7fb0dc;"
+                  >{{ phoneDisplay }}</a
+                >
+                <p
+                  style="
+                    font-size: 0.72rem;
+                    text-transform: uppercase;
+                    letter-spacing: 0.08em;
+                    color: #68798c;
+                    margin-top: 18px;
+                  "
+                >
+                  Address
+                </p>
+                <p
+                  style="
+                    margin-top: 4px;
+                    font-size: 0.85rem;
+                    line-height: 1.6;
+                    color: #c5d3de;
+                    white-space: pre-line;
+                  "
+                >
+                  {{ addressText }}
+                </p>
+              </div>
+            </div>
+            <div>
+              <p
+                style="
+                  font-size: 0.78rem;
+                  font-weight: 700;
+                  letter-spacing: 0.1em;
+                  text-transform: uppercase;
+                  color: #ffffff;
+                  margin-bottom: 16px;
+                "
+              >
+                Quick links
+              </p>
+              <nav style="display: flex; flex-direction: column; gap: 12px">
+                <a
+                  href="index.dc.html"
+                  style="color: #c5d3de; font-size: 0.85rem"
+                  style-hover="color:#ffffff;"
+                  >Home</a
+                >
+                <a
+                  href="about.dc.html"
+                  style="color: #c5d3de; font-size: 0.85rem"
+                  style-hover="color:#ffffff;"
+                  >About</a
+                >
+                <a
+                  href="services.dc.html"
+                  style="color: #c5d3de; font-size: 0.85rem"
+                  style-hover="color:#ffffff;"
+                  >Services</a
+                >
+                <a
+                  href="pricing.dc.html"
+                  style="color: #c5d3de; font-size: 0.85rem"
+                  style-hover="color:#ffffff;"
+                  >Pricing</a
+                >
+                <a
+                  href="contact.dc.html"
+                  style="color: #c5d3de; font-size: 0.85rem"
+                  style-hover="color:#ffffff;"
+                  >Contact</a
+                >
+              </nav>
+            </div>
+          </div>
+          <div
+            style="
+              border-top: 1px solid rgba(255, 255, 255, 0.1);
+              margin-top: 40px;
+              padding-top: 24px;
+              font-size: 0.78rem;
+            "
+          >
+            © 2026 FinAdWorks. All rights reserved.
+          </div>
+        </div>
+      </footer>
+    </x-dc>
+    <script
+      type="text/x-dc"
+      data-dc-script
+      data-props='{"showPhotoBanner":{"editor":"boolean","default":true,"tsType":"boolean","section":"Sections"},"showTestimonials":{"editor":"boolean","default":true,"tsType":"boolean","section":"Sections"}}'
+    >
+      const TESTIMONIALS = [
+        { quote: "Our new website looks far more professional, and we're consistently receiving enquiries through the contact form each week.", name: 'James Carter', role: 'Independent Financial Adviser' },
+        { quote: 'The team understood our business from day one. Our website now reflects the quality of advice we provide to clients.', name: 'Sarah Mitchell', role: 'Mortgage Adviser' },
+        { quote: 'Having one dedicated team managing our website and digital marketing has saved us valuable time and helped us focus on our clients.', name: 'Michael Brown', role: 'Wealth Manager' },
+        { quote: 'The process was straightforward from start to finish. Communication was excellent, and the final website exceeded our expectations.', name: 'Emily Davis', role: 'Financial Planner' },
+        { quote: 'Having our socials and website handled by one team who understands financial services made this easy.', name: 'David Wilson', role: 'Insurance Adviser' },
+        { quote: 'The reporting is clear, the pricing is fixed, and the results have been worth every penny.', name: 'Lisa Johnson', role: 'Tax Consultant' },
+      ];
+
+      const COUNTRIES = {
+        uk: { label: 'United Kingdom', phone: '+44 7765 826 465', tel: 'tel:+447765826465', address: 'Profile West\n950 Great West Road\nBrentford\nEngland\nTW8 9ES' },
+        india: { label: 'India', phone: '+91 9605 406 435', tel: 'tel:+919605406435', address: '9C, Heavenly Plaza\nVazhakkala\nErnakulam\nKerala 682021' },
+      };
+
+      class Component extends DCLogic {
+        state = { menuOpen: false, testiPage: 0, footerCountry: 'uk', footerCountryOpen: false, footerFading: false };
+        selectCountry(key) {
+          this.setState({ footerFading: true, footerCountryOpen: false });
+          setTimeout(() => this.setState({ footerCountry: key, footerFading: false }), 200);
+        }
+        renderVals() {
+          const c = COUNTRIES[this.state.footerCountry];
+          const perPage = 3;
+          const totalPages = Math.ceil(TESTIMONIALS.length / perPage);
+          const page = this.state.testiPage;
+          return {
+            showPhotoBanner: this.props.showPhotoBanner ?? true,
+            showTestimonials: this.props.showTestimonials ?? true,
+            menuOpen: this.state.menuOpen,
+            toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+            closeMenu: () => this.setState({ menuOpen: false }),
+            pages: Array.from({ length: totalPages }, (_, i) => ({
+              items: TESTIMONIALS.slice(i * perPage, i * perPage + perPage),
+              slideStyle: `flex-grow:0;flex-shrink:0;width:${100 / totalPages}%;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;`,
+            })),
+            trackWidthPct: totalPages * 100,
+            trackTransformPct: -(page * (100 / totalPages)),
+            goPrev: () => this.setState(s => ({ testiPage: (s.testiPage - 1 + totalPages) % totalPages })),
+            goNext: () => this.setState(s => ({ testiPage: (s.testiPage + 1) % totalPages })),
+            onDragStart: (e) => { this._dragX = e.clientX; },
+            onDragEnd: (e) => {
+              if (this._dragX == null) return;
+              const dx = e.clientX - this._dragX;
+              this._dragX = null;
+              if (dx < -40) this.setState(s => ({ testiPage: (s.testiPage + 1) % totalPages }));
+              else if (dx > 40) this.setState(s => ({ testiPage: (s.testiPage - 1 + totalPages) % totalPages }));
+            },
+            pageDots: Array.from({ length: totalPages }, (_, i) => ({
+              color: i === page ? '#1A69B3' : '#d5dade',
+              select: () => this.setState({ testiPage: i }),
+            })),
+            countryLabel: c.label,
+            countryOpen: this.state.footerCountryOpen,
+            toggleCountry: () => this.setState(s => ({ footerCountryOpen: !s.footerCountryOpen })),
+            countryOptions: Object.keys(COUNTRIES).map(k => ({ label: COUNTRIES[k].label, select: () => this.selectCountry(k) })),
+            telHref: c.tel,
+            phoneDisplay: c.phone,
+            addressText: c.address,
+            fadeOpacity: this.state.footerFading ? 0 : 1,
+          };
+        }
+      }
+    </script>
+  </body>
+</html>
